@@ -1,0 +1,34 @@
+# Local working files and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.log
+run_log.txt
+nhat_ky_loi.md
+.anm-*/
+.slide*/
+.study*/
+debug/
+tmp/
+temp/
+~$*
+
+# Full datasets and downloaded/checkpoint archives stay on Drive
+*.dat
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.exe
+*.dll
+ember2018_v2-*/
+runs/
+
+# Older duplicate run and local notebook-generation helpers
+ANM_EMBER_GPU/ANM_EMBER_GPU/
+Demo_EMBER/build_comparison.py
+Demo_EMBER/update_reference_label.py
+Demo_EMBER/*.html

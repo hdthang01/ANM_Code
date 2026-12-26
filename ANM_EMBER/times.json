@@ -1,0 +1,8 @@
+{
+  "ember2017_v1/download_extract_min": 3.4,
+  "ember2017_v1/vectorize_train_min": 13.5,
+  "ember2017_v1/vectorize_test_min": 3.1,
+  "ember2018_v2/download_extract_min": 3.9,
+  "ember2018_v2/vectorize_train_min": 12.9,
+  "ember2018_v2/vectorize_test_min": 3.3
+}
